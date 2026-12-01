@@ -358,6 +358,12 @@ def chip(x: float, y: float, label: str, size: float = 12.5) -> tuple[str, float
     return svg, w
 
 
+def write_text_lf(path: pathlib.Path, text: str) -> None:
+    """Always write LF so the repo does not churn on CRLF/LF differences."""
+    with path.open("w", encoding="utf-8", newline="\n") as fh:
+        fh.write(text)
+
+
 def card_defs(prefix: str, stops: tuple[str, str, str] = ("#FFF9FC", "#FFF1F8", "#FFE7F2")) -> str:
     a, b, c = stops
     return f"""  <defs>
@@ -795,7 +801,7 @@ def update_readme(d: dict) -> None:
     pattern = re.compile(
         re.escape(README_MARKER_START) + r".*?" + re.escape(README_MARKER_END), re.S
     )
-    README_PATH.write_text(pattern.sub(lambda _: replacement, text), encoding="utf-8")
+    write_text_lf(README_PATH, pattern.sub(lambda _: replacement, text))
 
 
 # --------------------------------------------------------------------------- #
@@ -812,13 +818,13 @@ def main() -> int:
     data = collect(token)
     ASSETS.mkdir(exist_ok=True)
 
-    (ASSETS / "hero.svg").write_text(render_hero(data), encoding="utf-8")
-    (ASSETS / "stats.svg").write_text(render_stats(data), encoding="utf-8")
-    (ASSETS / "langs.svg").write_text(render_langs(data), encoding="utf-8")
+    write_text_lf(ASSETS / "hero.svg", render_hero(data))
+    write_text_lf(ASSETS / "stats.svg", render_stats(data))
+    write_text_lf(ASSETS / "langs.svg", render_langs(data))
 
     activity = render_activity(data)
     if activity:
-        (ASSETS / "activity.svg").write_text(activity, encoding="utf-8")
+        write_text_lf(ASSETS / "activity.svg", activity)
     else:
         print("! skipping activity.svg (no contribution data)", file=sys.stderr)
 
