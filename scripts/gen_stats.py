@@ -583,7 +583,8 @@ def render_stats(d: dict) -> str:
             f"</g>"
         )
 
-    updated = dt.datetime.now(TZ).strftime("%Y-%m-%d %H:%M")
+    # 只保留日期：这样每天一次的重绘才会改动文件，普通 push 触发的重跑不会凭空产生提交
+    updated = dt.datetime.now(TZ).strftime("%Y-%m-%d")
 
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="GitHub 数据：{esc(fmt(d['repos']))} 个仓库，{esc(fmt(d['stars']))} 个 star">
 {styles()}
