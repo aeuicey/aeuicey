@@ -24,7 +24,8 @@
 </p>
 
 <p align="center">
-  <sub>上面三张卡片由 GitHub Actions 每天自动重绘，数字全部实时取自 GitHub API</sub>
+  <sub>下面三张卡片由 GitHub Actions 每天自动重绘，数字全部实时取自 GitHub API</sub><br>
+  <a href="https://github.com/aeuicey/aeuicey/actions/workflows/profile.yml"><img src="https://img.shields.io/github/actions/workflow/status/aeuicey/aeuicey/profile.yml?style=flat-square&label=%E5%8D%A1%E7%89%87%E8%87%AA%E5%8A%A8%E5%88%B7%E6%96%B0&color=F472B6" alt="cards workflow status"></a>
 </p>
 
 <h3 align="center">🧰 技术栈</h3>
