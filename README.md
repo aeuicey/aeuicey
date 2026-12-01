@@ -1,90 +1,101 @@
-<div align="center">
+<p align="center">
+  <img src="assets/hero.svg" alt="aeuicey · 工程管理在读 · SERN 全栈 · 坐标南京" width="100%">
+</p>
 
-  <img src="https://avatars.githubusercontent.com/u/170001961?v=4" width="130" alt="avatar" />
+<h3 align="center">🌸 关于我</h3>
 
-  # 🌸 欢迎光临 aeuicey 的小窝 🌸
+<p align="center">
+  📍 坐标南京 · 在读大学生 · 工程管理专业<br>
+  🧱 日常主力 <b>SERN</b>：SQL Server · Express · React · Node.js<br>
+  🛠️ 也折腾 TypeScript、Python 和一点点设计<br>
+  🌱 正在把脑袋里的想法做成能跑起来的小工具
+</p>
 
- 
-</div>
+<h3 align="center">📊 GitHub 数据</h3>
 
----
+<p align="center">
+  <img src="assets/stats.svg" alt="GitHub 数据" width="48%">
+  &nbsp;
+  <img src="assets/langs.svg" alt="常用语言" width="48%">
+</p>
 
-## 🎀 关于我
+<p align="center">
+  <img src="assets/activity.svg" alt="近一年贡献热力图" width="100%">
+</p>
 
-- 🌷 坐标南京的在读大学生，专业是 **工程管理**
-- 📖 日常在学和用的技术栈：`SERN`（SQL Server · Express · React · Node.js）
-- 🔭 折腾过的方向：博客搭建、B 站生态小工具、桌面小软件、AI Skill
-- 🌱 欢迎来我的仓库开 `Issue` / 提 `PR`，或者只是打个招呼也行～
-- 💬 信条：把复杂的问题拆开，然后一块一块吃掉它 🍰
+<p align="center">
+  <sub>上面三张卡片由 GitHub Actions 每天自动重绘，数字全部实时取自 GitHub API</sub>
+</p>
 
----
+<h3 align="center">🧰 技术栈</h3>
 
-## 🧸 技能树
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nodejs,java,py,mysql,postgres,html,css,git,github,vscode,figma&perline=7" alt="技术栈">
+</p>
 
-<div align="center">
+<h3 align="center">📌 精选项目</h3>
 
-  <img src="https://skillicons.dev/icons?i=js,ts,react,nodejs,express,java,python,cs,html,css,git,vscode,idea&perline=7" alt="skills" />
+<table align="center">
+  <tr>
+    <th align="center">项目</th>
+    <th align="center">它是什么</th>
+    <th align="center">语言</th>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://github.com/aeuicey/class-schedule-automation"><b>class-schedule-automation</b></a></td>
+    <td align="center">大模型 Skill：自动识别课表 → 结构化数据 → 多格式导出并同步日历</td>
+    <td align="center">Python</td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://github.com/aeuicey/music-unlocker-server"><b>music-unlocker-server</b></a></td>
+    <td align="center">把 Unlock Music 编译成免安装绿色单文件 EXE，双击即用</td>
+    <td align="center">TypeScript</td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://github.com/aeuicey/bilibilianalysis-server"><b>bilibilianalysis-server</b></a></td>
+    <td align="center">BiliAnalysis 服务端：B 站视频 / 直播 CDN 直链解析 API</td>
+    <td align="center">JavaScript</td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://github.com/aeuicey/bilibili-halo-plugin-player"><b>bilibili-halo-plugin-player</b></a></td>
+    <td align="center">Halo 博客的 B 站播放器插件，支持扫码登录、DASH 音画分离</td>
+    <td align="center">Java</td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://github.com/aeuicey/cailiao.github.io"><b>cailiao.github.io</b></a></td>
+    <td align="center">复习知识点的多端自适应页面，比 Word / PDF 更适合碎片时间</td>
+    <td align="center">HTML</td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://github.com/aeuicey/SunFlowerClub"><b>SunFlowerClub</b></a></td>
+    <td align="center">社团官网，从零搭起来的一整套前台 + 样式</td>
+    <td align="center">Stylus</td>
+  </tr>
+</table>
 
-</div>
+<h3 align="center">🌱 最近在折腾</h3>
 
-| 分类 | 内容 |
-| :--- | :--- |
-| 🖥️ 语言 | JavaScript · TypeScript · Java · Python · C# |
-| 🌐 前端 | React · HTML/CSS |
-| ⚙️ 后端 | Node.js · Express |
-| 🗄️ 数据 | SQL Server |
-| 🛠️ 工具 | Git · VS Code · IDEA |
+<!-- recent:start -->
 
----
+<p align="center">
+  <a href="https://github.com/aeuicey/bilibilianalysis-server"><b>bilibilianalysis-server</b></a> <code>JavaScript</code> — BiliAnalysis 的服务器端部署版本 —— 提供 B 站视…<br>
+  <a href="https://github.com/aeuicey/bilibili-halo-plugin-player"><b>bilibili-halo-plugin-player</b></a> <code>Java</code> — 为 Halo 博客系统提供 B站视频播放器嵌入插件，支持扫码登录获…<br>
+  <a href="https://github.com/aeuicey/SunFlowerClub"><b>SunFlowerClub</b></a> <code>Stylus</code> — SunFlowerClub源代码
+</p>
 
-## ⭐ 我的宝贝项目
+<!-- recent:end -->
 
-| 项目 | 简介 |
-| :--- | :--- |
-| 📝 **Hexo 博客静态资源存储库** | 个人博客的图片与静态资源仓库 |
-| 📺 **B 站视频播放器插件（Halo）** | 为 Halo 博客提供 B 站视频嵌入，支持扫码登录、DASH 音画分离、多清晰度切换 |
-| 🔗 **BiliAnalysis 服务端** | B 站视频 / 直播 CDN 直链解析 API 的部署版 |
-| 📅 **全自动课表流水线 Skill** | 大模型 Skill：识别课表文档 → 提取结构化数据 → 导出多种格式并接入日历 |
-| 🎵 **Unlock Music 单文件版** | 将 Unlock Music 编译为免安装绿色 EXE，双击即用 |
-| 🎧 **Cavern（汉化中）** | Fork 自 VoidXH/Cavern，基于对象的音频引擎，支持 Dolby Atmos 渲染 |
+<h3 align="center">📮 找到我</h3>
 
----
+<p align="center">
+  <a href="https://github.com/aeuicey"><img src="https://img.shields.io/badge/GitHub-aeuicey-F472B6?logo=github&logoColor=white&style=for-the-badge" alt="GitHub"></a>&nbsp;
+  <a href="mailto:Alicebhs@outlook.com"><img src="https://img.shields.io/badge/Outlook-Alicebhs%40outlook.com-0EA5E9?logo=microsoft-outlook&logoColor=white&style=for-the-badge" alt="Outlook"></a>&nbsp;
+  <img src="https://img.shields.io/badge/WeChat-Vertin__Slixey-07C160?logo=wechat&logoColor=white&style=for-the-badge" alt="WeChat">
+</p>
 
-## 📊 GitHub 小数据
+<hr>
 
-<div align="center">
-
-  <img src="./assets/stats.svg" alt="stats" />
-  <img src="./assets/langs.svg" alt="top langs" />
-
-  <br/>
-
-  <img src="https://streak-stats.demolab.com?user=aeuicey&background=FFFFFF&border=F9C5D5&stroke=F9C5D5&ring=F472B6&fire=FB7185&currStreakNum=F472B6&sideNums=F472B6&currStreakLabel=9CA3AF&sideLabels=9CA3AF&dates=9CA3AF" alt="streak" />
-
-  <br/>
-
-  <img src="https://ghchart.rshah.org/F472B6/aeuicey" alt="contribution graph" />
-
-</div>
-
----
-
-## 📮 找到我
-
-<div align="center">
-
-  [![GitHub](https://img.shields.io/badge/GitHub-aeuicey-F472B6?logo=github&logoColor=white&style=for-the-badge)](https://github.com/aeuicey)
-  [![Email](https://img.shields.io/badge/Outlook-Alicebhs%40outlook.com-0EA5E9?logo=microsoft-outlook&logoColor=white&style=for-the-badge)](mailto:Alicebhs@outlook.com)
-  [![WeChat](https://img.shields.io/badge/WeChat-Vertin__Slixey-07C160?logo=wechat&logoColor=white&style=for-the-badge)]()
-
-</div>
-
----
-
-<div align="center">
-
-  ✨ 愿每一行代码都被温柔以待 ✨
-
-  ⭐ 感谢你的到访，欢迎 Star 和 Follow 呀～ ⭐
-
-</div>
+<p align="center">
+  ✨ 愿每一行代码都被温柔以待 ✨<br>
+  ⭐ 感谢你的到访，欢迎 Star 和 Follow 呀～
+</p>

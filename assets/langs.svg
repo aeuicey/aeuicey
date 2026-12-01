@@ -1,39 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="495" height="200" viewBox="0 0 495 200">
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="240" viewBox="0 0 495 240" role="img" aria-label="最常用语言：HTML 38%, JavaScript 14%, Python 14%, Java 5%, Stylus 5%">
+<style>
+    .spin { animation: spin 44s linear infinite; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    .pulse { animation: pulse 2.6s ease-in-out infinite; }
+    @keyframes pulse { 50% { opacity: .35; } }
+    @media (prefers-reduced-motion: reduce) {
+      .spin, .pulse { animation: none !important; }
+    }
+    
+  </style>
   <defs>
-    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#FFF5F9"/>
-      <stop offset="1" stop-color="#FFE8F1"/>
+    <linearGradient id="l-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFF9FC"/>
+      <stop offset="0.6" stop-color="#FFF1F8"/>
+      <stop offset="1" stop-color="#FFE7F2"/>
+    </linearGradient>
+    <linearGradient id="l-accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#F472B6"/>
+      <stop offset="1" stop-color="#FB7185"/>
     </linearGradient>
   </defs>
-  <rect x="1" y="1" width="493" height="198" rx="14" fill="url(#bg2)" stroke="#F9C5D5" stroke-width="2"/>
+  <rect x="1" y="1" width="493" height="238" rx="16" fill="url(#l-bg)" stroke="#F9C5D5" stroke-width="2"/>
 
-  <text x="24" y="38" font-family="Verdana, sans-serif" font-size="18" font-weight="bold" fill="#EC4899">🧁 Most Used Languages</text>
-  <line x1="24" y1="52" x2="471" y2="52" stroke="#F9C5D5" stroke-width="1.5"/>
+  <text x="26" y="37" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Segoe UI',Verdana,sans-serif" font-size="17" font-weight="700" fill="#DB2777">🧁 常用语言</text>
+  <text x="469" y="36" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Segoe UI',Verdana,sans-serif" font-size="9.5" fill="#F9A8D4" text-anchor="end">按仓库主力语言</text>
+  <line x1="26" y1="51" x2="469" y2="51" stroke="#F9C5D5" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="443" stroke-dashoffset="443"><animate attributeName="stroke-dashoffset" from="443" to="0" dur=".9s" begin="0.1s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.25 0.1 0.25 1"/></line>
 
-  <!-- 条形图: 基于 64 个仓库的语言占比(有语言的仓库33个) -->
-  <!-- HTML 8 24.2% -->
-  <text x="24" y="78" font-family="Verdana, sans-serif" font-size="12" fill="#374151">HTML</text>
-  <rect x="100" y="67" width="324" height="14" rx="7" fill="#F3F4F6"/>
-  <rect x="100" y="67" width="324" height="14" rx="7" fill="#E34C26"/>
-  <text x="471" y="78" font-family="Verdana, sans-serif" font-size="12" font-weight="bold" fill="#EC4899" text-anchor="end">24.2%</text>
+  <circle cx="29" cy="80" r="4.2" fill="#e34c26"/><text x="41" y="84" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Segoe UI',Verdana,sans-serif" font-size="12" fill="#4B5563">HTML</text><rect x="118" y="75" width="278" height="10" rx="5" fill="#FCE7F3"/><rect x="118" y="75" width="105.9" height="10" rx="5" fill="#e34c26"><animate attributeName="width" from="0" to="105.9" begin="0.18s" dur=".95s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.25 0.1 0.25 1"/></rect><text x="469" y="84" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Segoe UI',Verdana,sans-serif" font-size="12" font-weight="700" fill="#DB2777" text-anchor="end">38.1%</text><circle cx="29" cy="108" r="4.2" fill="#f1e05a"/><text x="41" y="112" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Segoe UI',Verdana,sans-serif" font-size="12" fill="#4B5563">JavaScript</text><rect x="118" y="103" width="278" height="10" rx="5" fill="#FCE7F3"/><rect x="118" y="103" width="39.7" height="10" rx="5" fill="#f1e05a"><animate attributeName="width" from="0" to="39.7" begin="0.30s" dur=".95s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.25 0.1 0.25 1"/></rect><text x="469" y="112" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Segoe UI',Verdana,sans-serif" font-size="12" font-weight="700" fill="#DB2777" text-anchor="end">14.3%</text><circle cx="29" cy="136" r="4.2" fill="#3572A5"/><text x="41" y="140" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Segoe UI',Verdana,sans-serif" font-size="12" fill="#4B5563">Python</text><rect x="118" y="131" width="278" height="10" rx="5" fill="#FCE7F3"/><rect x="118" y="131" width="39.7" height="10" rx="5" fill="#3572A5"><animate attributeName="width" from="0" to="39.7" begin="0.42s" dur=".95s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.25 0.1 0.25 1"/></rect><text x="469" y="140" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Segoe UI',Verdana,sans-serif" font-size="12" font-weight="700" fill="#DB2777" text-anchor="end">14.3%</text><circle cx="29" cy="164" r="4.2" fill="#b07219"/><text x="41" y="168" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Segoe UI',Verdana,sans-serif" font-size="12" fill="#4B5563">Java</text><rect x="118" y="159" width="278" height="10" rx="5" fill="#FCE7F3"/><rect x="118" y="159" width="13.2" height="10" rx="5" fill="#b07219"><animate attributeName="width" from="0" to="13.2" begin="0.54s" dur=".95s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.25 0.1 0.25 1"/></rect><text x="469" y="168" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Segoe UI',Verdana,sans-serif" font-size="12" font-weight="700" fill="#DB2777" text-anchor="end">4.8%</text><circle cx="29" cy="192" r="4.2" fill="#ff6347"/><text x="41" y="196" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Segoe UI',Verdana,sans-serif" font-size="12" fill="#4B5563">Stylus</text><rect x="118" y="187" width="278" height="10" rx="5" fill="#FCE7F3"/><rect x="118" y="187" width="13.2" height="10" rx="5" fill="#ff6347"><animate attributeName="width" from="0" to="13.2" begin="0.66s" dur=".95s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.25 0.1 0.25 1"/></rect><text x="469" y="196" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Segoe UI',Verdana,sans-serif" font-size="12" font-weight="700" fill="#DB2777" text-anchor="end">4.8%</text>
 
-  <!-- Python 5 15.2% -->
-  <text x="24" y="106" font-family="Verdana, sans-serif" font-size="12" fill="#374151">Python</text>
-  <rect x="100" y="95" width="324" height="14" rx="7" fill="#F3F4F6"/>
-  <rect x="100" y="95" width="204" height="14" rx="7" fill="#3572A5"/>
-  <text x="471" y="106" font-family="Verdana, sans-serif" font-size="12" font-weight="bold" fill="#EC4899" text-anchor="end">15.2%</text>
-
-  <!-- TypeScript 3 9.1% -->
-  <text x="24" y="134" font-family="Verdana, sans-serif" font-size="12" fill="#374151">TypeScript</text>
-  <rect x="100" y="123" width="324" height="14" rx="7" fill="#F3F4F6"/>
-  <rect x="100" y="123" width="122" height="14" rx="7" fill="#3178C6"/>
-  <text x="471" y="134" font-family="Verdana, sans-serif" font-size="12" font-weight="bold" fill="#EC4899" text-anchor="end">9.1%</text>
-
-  <!-- JavaScript 3 9.1% -->
-  <text x="24" y="162" font-family="Verdana, sans-serif" font-size="12" fill="#374151">JavaScript</text>
-  <rect x="100" y="151" width="324" height="14" rx="7" fill="#F3F4F6"/>
-  <rect x="100" y="151" width="122" height="14" rx="7" fill="#F1E05A"/>
-  <text x="471" y="162" font-family="Verdana, sans-serif" font-size="12" font-weight="bold" fill="#EC4899" text-anchor="end">9.1%</text>
-
-  <text x="24" y="188" font-family="Verdana, sans-serif" font-size="11" fill="#F9A8D4">另有 Vue · C# · C++ · Java · CSS · Lua · Swift · Kotlin · Dart 等 🎀</text>
+  <text x="26" y="226" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Segoe UI',Verdana,sans-serif" font-size="9.5" fill="#F9A8D4">21 个仓库 · 共 10 种语言 · 还有 TypeScript · C# · Lua · Vue</text>
 </svg>

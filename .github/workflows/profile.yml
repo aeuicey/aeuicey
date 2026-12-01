@@ -1,0 +1,49 @@
+name: Refresh profile cards
+
+on:
+  schedule:
+    # 每天 16:10 UTC = 北京时间次日 00:10
+    - cron: "10 16 * * *"
+  push:
+    branches: [main]
+    paths:
+      - "scripts/gen_stats.py"
+      - ".github/workflows/profile.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-cards
+  cancel-in-progress: true
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate SVG cards
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/gen_stats.py
+
+      - name: Commit refreshed cards
+        run: |
+          set -euo pipefail
+          if git diff --quiet -- assets README.md; then
+            echo "cards already up to date"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets README.md
+          git commit -m "chore: refresh profile cards"
+          git push
