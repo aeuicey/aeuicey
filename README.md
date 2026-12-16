@@ -79,9 +79,9 @@
 <!-- recent:start -->
 
 <p align="center">
+  <a href="https://github.com/aeuicey/My-DeepSeek-Harness"><b>My-DeepSeek-Harness</b></a> <code>JavaScript</code> — 这是一个特别的仓库，用来存放我的DSH偏好设置<br>
   <a href="https://github.com/aeuicey/bilibilianalysis-server"><b>bilibilianalysis-server</b></a> <code>JavaScript</code> — BiliAnalysis 的服务器端部署版本 —— 提供 B 站视…<br>
-  <a href="https://github.com/aeuicey/bilibili-halo-plugin-player"><b>bilibili-halo-plugin-player</b></a> <code>Java</code> — 为 Halo 博客系统提供 B站视频播放器嵌入插件，支持扫码登录获…<br>
-  <a href="https://github.com/aeuicey/SunFlowerClub"><b>SunFlowerClub</b></a> <code>Stylus</code> — SunFlowerClub源代码
+  <a href="https://github.com/aeuicey/bilibili-halo-plugin-player"><b>bilibili-halo-plugin-player</b></a> <code>Java</code> — 为 Halo 博客系统提供 B站视频播放器嵌入插件，支持扫码登录获…
 </p>
 
 <!-- recent:end -->
